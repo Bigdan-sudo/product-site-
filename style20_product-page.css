@@ -1,0 +1,223 @@
+html{
+    font-size: 62.5%;
+    font-family: Arial, sans-serif;
+    background-color: #cbe6fd;
+        
+
+}
+
+
+.main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+
+#image_div {
+    position: relative;
+    width: 350px;
+    height: 520px;
+    background-color: black;
+    overflow: hidden;
+}
+  
+#input-uri {
+    position: absolute; /* Ca să fie pus peste imagine */
+    left: 300px;
+    top: 85%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+}
+  
+#input-uri input[type="radio"] {
+    width: 15px;
+    height: 15px;
+}
+#main-image{
+    
+    width: 90%;
+    height: 90%;
+    object-fit: 400px;
+    margin-top: 60px;
+    
+}
+
+
+
+
+
+
+#info_div{
+    width: 350px;
+    height: 480px;
+    background-color: white;
+    
+
+}
+
+.myH1{
+
+    font-size: 3.2rem;
+    font-weight: 600;
+    margin: 40px 0 0 40px;
+
+}
+
+
+.myH3{
+    font-size: 2.6rem;
+    color: gray;
+    margin: 10px 0 0 40px;
+    
+}
+
+
+.myH5{
+    font-size: 1.3rem;
+    color: rgb(0, 200, 83);
+    margin: 10px 0 0 40px;
+     
+}
+
+.p-descriere{
+    font-size: 13px;
+    color: rgb(143, 140, 140);
+    margin: 30px 0 0 40px;
+    line-height: 20px;
+}
+
+
+
+
+.size1{
+    background-color: white;
+    border: none;
+    color: gray;
+    padding: 0 10px;
+    font-weight: 600;
+}
+
+.size1 span {
+    cursor: pointer;
+}
+
+
+
+
+
+#size{
+    display: flex;
+    margin: 30px 0 0 40px;
+}
+
+.p-size{
+    color: gray;
+    font-size: 13px;
+    padding-right: 20px ;
+}
+
+
+
+
+
+
+
+
+.color-selector {
+    display: flex;
+    gap: 12px;
+    margin: 10px 0 0 40px;
+}
+
+
+.p-color{
+    color: gray;
+    font-size: 13px;
+    margin: 2px 0 0 0 ;
+    padding-right: 10px;
+}
+
+
+
+.color-option input[type="radio"] {  /*asta tot ii importanta*/
+    display: none;
+}
+
+.color-option label {
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    border-radius: 50%;
+    border: 2px solid white;
+    cursor: pointer;
+
+}
+
+/* Culorile */
+.color-red   { background-color: red; }
+.color-blue  { background-color: green; }
+.color-green { background-color: blue; }
+.color-black { background-color:bisque; }
+
+/* Când este selectat: border negru */
+input[type="radio"]:checked + label {
+    box-shadow: 0 0 0 1px black;
+}
+
+
+
+
+
+
+
+#quantity{
+    display: flex;
+    margin: 20px 0 0 40px;
+}
+
+.p-number{
+    color: gray;
+    font-size: 13px;
+    margin: 2px 0 0 0 ;
+    padding-right: 10px;
+}
+
+#numberOf{
+    width: 50px;
+    border-radius: 10px;
+    background-color: rgb(226, 226, 226);
+    border: none;
+    text-align: center;
+}
+
+
+#buyB{
+    margin: 40px 0 0 40px;
+    width: 260px;
+    height: 35px;
+    background-color: #4A3CFF ;
+    color: white;
+    font-size: 14px;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.3);
+    cursor: pointer;
+
+
+}
+#buyB:hover{
+    background-color: #3a2cfe ;
+}
+
+
+
+
+
